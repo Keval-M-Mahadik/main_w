@@ -196,16 +196,16 @@ def _data_file(name):
 
 
 USER_BOT_TOKEN  = _env("USER_BOT_TOKEN",
-                       "8771414496:AAFYzQhg0oylnp0tdFAgIY_7y6es2ARoKGI")
+                       "9158757004:AAHDpnrHdzpvofEmzymxH_NzVimbrY_3Hks")
 ADMIN_BOT_TOKEN = _env("ADMIN_BOT_TOKEN",
-                       _env("ADMIN_BOT_TOKEN_1", "8916442795:AAH7urMyre5IKVr9_SdygsNFODqryHpbVrU"))
+                       _env("ADMIN_BOT_TOKEN_1", "9260683362:AAEAd1aWQnzlybBcfSoPavsobSpFezyaz78"))
 
-LEAKOSINT_API_KEY = _env("LEAKOSINT_API_KEY", "405696785:2gafVtDu")
+LEAKOSINT_API_KEY = _env("LEAKOSINT_API_KEY", "405696785:f3QbbSlf")
 
-JOIN_CHANNEL_URL     = _env("JOIN_CHANNEL_URL", "https://t.me/Cyber_Warriors_22")
-JOIN_GROUP_URL       = _env("JOIN_GROUP_URL",   "https://t.me/Dark911_osint")
-JOIN_CHANNEL_CHAT_ID = _env("CHANNEL_CHAT_ID", "-1004360588658")
-JOIN_GROUP_CHAT_ID   = _env("GROUP_CHAT_ID",   "-1004344445959")
+JOIN_CHANNEL_URL     = _env("JOIN_CHANNEL_URL", "")
+JOIN_GROUP_URL       = _env("JOIN_GROUP_URL",   "")
+JOIN_CHANNEL_CHAT_ID = _env("CHANNEL_CHAT_ID", "")
+JOIN_GROUP_CHAT_ID   = _env("GROUP_CHAT_ID",   "")
 
 FORCE_JOIN_ENABLED = False
 
